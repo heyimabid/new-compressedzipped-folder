@@ -1,0 +1,522 @@
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Enhanced meta description -->
+    <meta name="description"
+        content="SimpleDevTools Terms of Service - Acceptable use policy, limitations, disclaimers, privacy standards, and client-side processing terms for free developer tools.">
+    <meta name="robots" content="index, follow">
+    <!-- Added metadata tags -->
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="30 days">
+    <meta name="author" content="SimpleDevTools">
+    <!-- Added Open Graph and Twitter tags -->
+    <meta property="og:title" content="Terms of Service – SimpleDevTools">
+    <meta property="og:description" content="SimpleDevTools Terms of Service - Acceptable use, limitations, privacy, and client-side processing terms.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://simpledevtools.tech/terms">
+    <meta property="og:image" content="https://simpledevtools.tech/logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Terms of Service – SimpleDevTools">
+    <meta name="twitter:description" content="SimpleDevTools Terms of Service policy.">
+    <meta name="twitter:image" content="https://simpledevtools.tech/logo.png">
+    <title>simpledevtools terms of service – Usage, Disclaimers & Policies</title>
+    <!-- Added JSON-LD terms of service markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Terms of Service - SimpleDevTools",
+        "description": "Terms of Service for SimpleDevTools platform",
+        "url": "https://simpledevtools.tech/terms",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "SimpleDevTools",
+            "url": "https://simpledevtools.tech"
+        },
+        "mainEntity": {
+            "@type": "TermsOfService",
+            "name": "SimpleDevTools Terms of Service",
+            "url": "https://simpledevtools.tech/terms"
+        }
+    }
+    </script>
+
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="Hsz4y6HoB+jznDcQTkjyfg" async></script>
+    <link rel="canonical" href="https://simpledevtools.tech/terms" />
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Iconify/Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Theme Initialization Script -->
+    <script>
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark')
+        } else {
+            document.documentElement.classList.remove('dark')
+        }
+    </script>
+
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        lightBg: '#FFFFFF',
+                        lightSurface: '#FAFAFA',
+                        darkBg: '#000000',
+                        darkSurface: '#111111',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Base styles */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Grid Backgrounds */
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+            mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+            -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+        }
+
+        .dark .bg-grid-pattern {
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        }
+
+        .bg-dot-pattern {
+            background-image: radial-gradient(rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .dark .bg-dot-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+        }
+
+        /* Glass Utilities */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        }
+
+        .dark .glass-nav {
+            background: rgba(0, 0, 0, 0.6);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+        }
+
+        .dark ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Ad Placeholder styling */
+        .ad-unit {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.02);
+            border: 1px dashed rgba(0, 0, 0, 0.1);
+            border-radius: 6px;
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 100px;
+        }
+
+        .dark .ad-unit {
+            background: rgba(255, 255, 255, 0.02);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .ad-unit::after {
+            content: 'Advertisement';
+            color: rgba(0, 0, 0, 0.2);
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 500;
+        }
+
+        .dark .ad-unit::after {
+            color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-lightBg dark:bg-darkBg text-neutral-900 dark:text-neutral-100 transition-colors duration-300 relative min-h-screen flex flex-col">
+
+    <!-- Background Layers -->
+    <div class="fixed inset-0 z-[-1] bg-lightBg dark:bg-darkBg transition-colors duration-300"></div>
+    <div class="fixed inset-0 z-[-1] bg-grid-pattern opacity-[0.6] pointer-events-none h-screen"></div>
+    <div class="fixed inset-0 z-[-1] bg-dot-pattern opacity-[0.3] pointer-events-none"></div>
+
+    <!-- Top Glow Effect -->
+    <div
+        class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-emerald-50/50 to-transparent dark:from-emerald-900/10 dark:to-transparent blur-[100px] z-[-1] rounded-full pointer-events-none">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2 group">
+                <img src="logo.png" alt="SimpleDevTools - Privacy-First Developer Tools Logo" class="w-8 h-8">
+                <span class="font-display font-medium text-lg tracking-tight">SimpleDevTools</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-500 dark:text-neutral-400">
+                <a href="/" class="hover:text-black dark:hover:text-white transition-colors">Home</a>
+                <a href="/tools" class="hover:text-black dark:hover:text-white transition-colors">Tools</a>
+                <a href="/terms" class="hover:text-black dark:hover:text-white transition-colors">Terms</a>
+                <a href="#contact" class="hover:text-black dark:hover:text-white transition-colors">Contact</a>
+
+                <div class="h-4 w-px bg-neutral-200 dark:bg-neutral-800"></div>
+
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle"
+                    class="p-2 rounded-full hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors text-neutral-600 dark:text-neutral-400 hover:text-black dark:hover:text-white focus:outline-none">
+                    <i data-lucide="sun" class="w-4 h-4 block dark:hidden"></i>
+                    <i data-lucide="moon" class="w-4 h-4 hidden dark:block"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-toggle" class="md:hidden p-2 text-neutral-600 dark:text-neutral-300">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden absolute top-16 left-0 right-0 bg-white dark:bg-black border-b border-neutral-200 dark:border-neutral-800">
+            <div class="px-6 py-4 space-y-3">
+                <a href="/"
+                    class="block text-sm font-medium text-neutral-900 dark:text-neutral-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Home</a>
+                <a href="/tools"
+                    class="block text-sm font-medium text-neutral-900 dark:text-neutral-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Developer Tools</a>
+                <a href="/how-it-works"
+                    class="block text-sm font-medium text-neutral-900 dark:text-neutral-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">How It Works</a>
+                <a href="/privacy-policy"
+                    class="block text-sm font-medium text-neutral-900 dark:text-neutral-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Privacy Policy</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-32 pb-24 px-6 relative z-10">
+        <div class="max-w-3xl mx-auto animate-slide-up">
+
+            <!-- Header -->
+            <div class="mb-16 border-b border-neutral-200 dark:border-neutral-800 pb-12">
+                <div
+                    class="flex items-center gap-2 mb-6 text-emerald-600 dark:text-emerald-500 text-xs font-mono uppercase tracking-widest">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                    <span>Terms of Service</span>
+                </div>
+                <h1
+                    class="font-display text-4xl md:text-5xl font-medium tracking-tight mb-6 text-neutral-900 dark:text-white">
+                    SimpleDevTools Terms of Service
+                </h1>
+                <p class="text-lg text-neutral-500 dark:text-neutral-400 leading-relaxed">
+                    These SimpleDevTools terms of service explain acceptable use, limitations, and important disclaimers for our privacy-first, client-side developer tools.
+                </p>
+                <div class="mt-6 flex items-center gap-2 text-sm text-neutral-400 dark:text-neutral-500">
+                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                    <span>Last updated: January 12, 2026</span>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="space-y-16">
+
+                <!-- Section 1 -->
+                <section>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="mt-1 hidden sm:block p-1.5 bg-neutral-100 dark:bg-neutral-900 rounded-md text-neutral-900 dark:text-neutral-100">
+                            <i data-lucide="database" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h2
+                                class="font-display text-xl font-medium tracking-tight mb-4 text-neutral-900 dark:text-white">
+                                simpledevtools terms of service: acceptance &amp; scope</h2>
+                            <div class="text-neutral-600 dark:text-neutral-400 leading-7 text-sm space-y-4">
+                                <p>
+                                    By accessing or using SimpleDevTools, you agree to these terms. These terms apply to all pages, tools, and content available on the SimpleDevTools website, including free online developer tools that run in your browser.
+                                </p>
+                                <div
+                                    class="bg-emerald-50/50 dark:bg-emerald-900/10 border border-emerald-100 dark:border-emerald-900/30 rounded-lg p-4 my-4">
+                                    <p
+                                        class="text-emerald-800 dark:text-emerald-200 text-xs font-medium flex items-center gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                        Most tools are designed for client-side processing.
+                                    </p>
+                                </div>
+                                <p>
+                                    If you do not agree with any part of these terms, please do not use the site. We may update these terms from time to time; continued use after updates means you accept the revised terms.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Ad Spot 1 -->
+                <div class="w-full my-8">
+                    <div class="ad-unit">
+                        <!-- AdSense Code Here -->
+                    </div>
+                </div>
+
+                <!-- Section 2 -->
+                <section>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="mt-1 hidden sm:block p-1.5 bg-neutral-100 dark:bg-neutral-900 rounded-md text-neutral-900 dark:text-neutral-100">
+                            <i data-lucide="cookie" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h2
+                                class="font-display text-xl font-medium tracking-tight mb-4 text-neutral-900 dark:text-white">
+                                Privacy, local storage &amp; analytics</h2>
+                            <div class="text-neutral-600 dark:text-neutral-400 leading-7 text-sm space-y-4">
+                                <p>
+                                    We use <strong>Local Storage</strong> to save preferences (for example, dark mode). This data stays on your device.
+                                </p>
+                                <p>
+                                    We also use third-party services that may set cookies or collect aggregated usage information:
+                                </p>
+                                <ul
+                                    class="list-disc pl-5 space-y-2 marker:text-neutral-300 dark:marker:text-neutral-600">
+                                    <li><strong>Ahrefs Analytics:</strong> Used to understand general traffic and pages visited.</li>
+                                    <li><strong>Advertising partners (if enabled):</strong> Ads may use cookies to serve and measure ads.</li>
+                                </ul>
+                                <p>
+                                    For more detail about how we think about privacy and client-side processing, see our <a href="/privacy-policy" class="underline decoration-neutral-300 hover:text-black dark:hover:text-white transition-colors">developer tools privacy policy</a> page.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 3 -->
+                <section>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="mt-1 hidden sm:block p-1.5 bg-neutral-100 dark:bg-neutral-900 rounded-md text-neutral-900 dark:text-neutral-100">
+                            <i data-lucide="globe-2" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h2
+                                class="font-display text-xl font-medium tracking-tight mb-4 text-neutral-900 dark:text-white">
+                                Acceptable use &amp; limitations</h2>
+                            <div class="text-neutral-600 dark:text-neutral-400 leading-7 text-sm space-y-4">
+                                <p>
+                                    You agree not to misuse the website or attempt to disrupt it (for example, by probing, attacking, scraping at abusive rates, or attempting to bypass security controls). You are responsible for how you use any output generated by the tools.
+                                </p>
+                                <p>
+                                    The site is provided on an “as is” basis. We do not guarantee that the tools will be error-free, suitable for a specific purpose, or available at all times.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="flex items-start gap-4">
+                        <div class="mt-1 hidden sm:block p-1.5 bg-neutral-100 dark:bg-neutral-900 rounded-md text-neutral-900 dark:text-neutral-100">
+                            <i data-lucide="file-warning" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-display text-xl font-medium tracking-tight mb-4 text-neutral-900 dark:text-white">Disclaimers</h2>
+                            <div class="text-neutral-600 dark:text-neutral-400 leading-7 text-sm space-y-4">
+                                <p>
+                                    SimpleDevTools is built to be fast and privacy-first, but it is not legal, security, or professional advice. Always validate outputs (for example, decoded JWT claims or generated hashes) against your own requirements.
+                                </p>
+                                <p>
+                                    We are not liable for damages, data loss, or business interruption arising from use of the site to the maximum extent permitted by law.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="flex items-start gap-4">
+                        <div class="mt-1 hidden sm:block p-1.5 bg-neutral-100 dark:bg-neutral-900 rounded-md text-neutral-900 dark:text-neutral-100">
+                            <i data-lucide="link-2" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-display text-xl font-medium tracking-tight mb-4 text-neutral-900 dark:text-white">Related Tools</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                                <a href="/json-formatter" class="p-3 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white/60 dark:bg-black/20 hover:bg-white dark:hover:bg-neutral-900 transition-colors">
+                                    <div class="font-medium text-neutral-900 dark:text-white">JSON formatter online</div>
+                                    <div class="text-neutral-500 dark:text-neutral-400">Format and validate JSON locally.</div>
+                                </a>
+                                <a href="/jwt-decoder" class="p-3 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white/60 dark:bg-black/20 hover:bg-white dark:hover:bg-neutral-900 transition-colors">
+                                    <div class="font-medium text-neutral-900 dark:text-white">JWT decoder online</div>
+                                    <div class="text-neutral-500 dark:text-neutral-400">Decode JWT header and payload in-browser.</div>
+                                </a>
+                                <a href="/hash-generator" class="p-3 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white/60 dark:bg-black/20 hover:bg-white dark:hover:bg-neutral-900 transition-colors">
+                                    <div class="font-medium text-neutral-900 dark:text-white">Hash generator online</div>
+                                    <div class="text-neutral-500 dark:text-neutral-400">Generate SHA and MD5 hashes quickly.</div>
+                                </a>
+                                <a href="/image-compressor" class="p-3 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white/60 dark:bg-black/20 hover:bg-white dark:hover:bg-neutral-900 transition-colors">
+                                    <div class="font-medium text-neutral-900 dark:text-white">Image compressor online</div>
+                                    <div class="text-neutral-500 dark:text-neutral-400">Compress images without upload.</div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 4 -->
+                <section id="contact">
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="mt-1 hidden sm:block p-1.5 bg-neutral-100 dark:bg-neutral-900 rounded-md text-neutral-900 dark:text-neutral-100">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h2
+                                class="font-display text-xl font-medium tracking-tight mb-4 text-neutral-900 dark:text-white">
+                                Contact Us</h2>
+                            <div class="text-neutral-600 dark:text-neutral-400 leading-7 text-sm space-y-4">
+                                <p>
+                                    If you have specific privacy concerns or requests, please reach out to us directly:
+                                </p>
+                                <a href="mailto:privacy@simpledevtools.tech"
+                                    class="inline-flex items-center gap-2 text-neutral-900 dark:text-white font-medium hover:underline decoration-neutral-300 dark:decoration-neutral-700 underline-offset-4">
+                                    privacy@simpledevtools.tech
+                                    <i data-lucide="arrow-up-right" class="w-3 h-3 text-neutral-400"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-black pt-12 pb-8 text-sm relative z-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="logo.png" alt="SimpleDevTools - Privacy-First Developer Tools Logo" class="w-8 h-8">
+                        <span
+                            class="font-display font-semibold tracking-tight text-neutral-900 dark:text-white">SimpleDevTools</span>
+                    </div>
+                    <p class="text-neutral-500 dark:text-neutral-400 max-w-xs leading-relaxed">
+                        Privacy-first utilities for the modern web. Built for developers, by developers.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-medium mb-4 text-neutral-900 dark:text-white">Legal</h4>
+                    <ul class="space-y-2 text-neutral-500 dark:text-neutral-400">
+                        <li><a href="privacy-policy"
+                                class="hover:text-black dark:hover:text-white transition-colors">Privacy
+                                Policy</a></li>
+                        <li><a href="terms" class="hover:text-black dark:hover:text-white transition-colors">Terms of
+                                Service</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-medium mb-4 text-neutral-900 dark:text-white">Site Links</h4>
+                    <ul class="space-y-2 text-neutral-500 dark:text-neutral-400">
+                        <li><a href="/json-formatter" class="hover:text-black dark:hover:text-white transition-colors">JSON Formatter</a></li>
+                        <li><a href="/base64-encoder" class="hover:text-black dark:hover:text-white transition-colors">Base64 Encoder</a></li>
+                        <li><a href="/regex-tester" class="hover:text-black dark:hover:text-white transition-colors">Regex Tester</a></li>
+                        <li><a href="/uuid-generator" class="hover:text-black dark:hover:text-white transition-colors">UUID Generator</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-neutral-200 dark:border-neutral-800">
+                <div class="flex items-center gap-2">
+                    <p class="text-neutral-400 text-xs">&copy; SimpleDevTools.tech. All rights reserved.</p>
+                    <div class="flex items-center gap-2">
+                        <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                        <span class="text-xs text-neutral-400">Systems Operational</span>
+                    </div>
+                </div>
+                <p class="text-neutral-400 text-xs mt-4 md:mt-0">Developed with love by <a href="https://sadmanabid.vercel.app" target="_blank" rel="noopener" class="text-neutral-500 dark:text-neutral-300 hover:text-black dark:hover:text-white transition-colors">Sadman Abid</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="site.js"></script>
+    <script>
+        lucide.createIcons({
+            attrs: {
+                'stroke-width': 1.5
+            }
+        });
+    </script>
+
+</body>
+
+</html>
